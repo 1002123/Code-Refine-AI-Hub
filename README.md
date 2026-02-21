@@ -94,6 +94,4 @@ Double-click `frontend/index.html` in File Explorer or open it in your browser.
 
 ---
 
-## 👨‍💻 Author
 
-Made with ❤️ by **Harsh**
